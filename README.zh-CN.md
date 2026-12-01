@@ -11,6 +11,7 @@
 | 软件 | 用途 |
 | --- | --- |
 | [皎月连](https://www.natpierce.cn/) (`natpierce`) | 内网穿透与虚拟组网工具。 |
+| [Wu10Man](https://github.com/WereDev/Wu10Man) (`wu10man`) | Windows 更新、系统服务和预装应用管理工具（上游已停止维护）。 |
 
 ## 使用方法
 

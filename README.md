@@ -11,6 +11,7 @@ This bucket aims to stay small and maintainable. Search results are leads for po
 | App | Description |
 | --- | --- |
 | [NatPierce](https://www.natpierce.cn/) (`natpierce`) | Network tunneling and virtual networking. |
+| [Wu10Man](https://github.com/WereDev/Wu10Man) (`wu10man`) | Manage Windows updates, system services, and preinstalled apps (upstream discontinued). |
 
 ## Usage
 
