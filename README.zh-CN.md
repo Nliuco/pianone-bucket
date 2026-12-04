@@ -10,8 +10,9 @@
 
 | 软件 | 用途 |
 | --- | --- |
+| [Hex Helper](https://github.com/steampunkboy666/hex-helper) (`hex-helper`) | 提供英雄联盟海克斯大乱斗的出装和强化建议。 |
 | [皎月连](https://www.natpierce.cn/) (`natpierce`) | 内网穿透与虚拟组网工具。 |
-| [Wu10Man](https://github.com/WereDev/Wu10Man) (`wu10man`) | Windows 更新、系统服务和预装应用管理工具（上游已停止维护）。 |
+| [Wu10Man](https://github.com/WereDev/Wu10Man) (`wu10man`) | 管理 Windows 更新、服务和预装应用（上游已停更）。 |
 
 ## 使用方法
 

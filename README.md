@@ -10,8 +10,9 @@ This bucket aims to stay small and maintainable. Search results are leads for po
 
 | App | Description |
 | --- | --- |
+| [Hex Helper](https://github.com/steampunkboy666/hex-helper) (`hex-helper`) | Build and augment advice for League of Legends ARAM Mayhem. |
 | [NatPierce](https://www.natpierce.cn/) (`natpierce`) | Network tunneling and virtual networking. |
-| [Wu10Man](https://github.com/WereDev/Wu10Man) (`wu10man`) | Manage Windows updates, system services, and preinstalled apps (upstream discontinued). |
+| [Wu10Man](https://github.com/WereDev/Wu10Man) (`wu10man`) | Manage Windows updates, services, and preinstalled apps (upstream discontinued). |
 
 ## Usage
 
