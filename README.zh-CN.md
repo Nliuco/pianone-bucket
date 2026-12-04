@@ -8,7 +8,7 @@
 
 ## 已收录软件
 
-| 软件 | 用途 |
+| 软件（manifest 名称） | 用途 |
 | --- | --- |
 | [Hex Helper](https://github.com/steampunkboy666/hex-helper) (`hex-helper`) | 提供英雄联盟海克斯大乱斗的出装和强化建议。 |
 | [皎月连](https://www.natpierce.cn/) (`natpierce`) | 内网穿透与虚拟组网工具。 |

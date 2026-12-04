@@ -8,7 +8,7 @@ This bucket aims to stay small and maintainable. Search results are leads for po
 
 ## Available apps
 
-| App | Description |
+| App (manifest name) | Description |
 | --- | --- |
 | [Hex Helper](https://github.com/steampunkboy666/hex-helper) (`hex-helper`) | Build and augment advice for League of Legends ARAM Mayhem. |
 | [NatPierce](https://www.natpierce.cn/) (`natpierce`) | Network tunneling and virtual networking. |
