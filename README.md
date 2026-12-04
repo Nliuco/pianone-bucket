@@ -29,6 +29,12 @@ scoop install pianone-bucket/<app-name>
 
 Replace `<app-name>` with the manifest name.
 
+## App inclusion and removal requests
+
+pianone-bucket is an independently maintained, noncommercial personal Scoop bucket. This repository maintains installation manifests for third-party software. Scoop uses the links in those manifests to download software from upstream release channels. Where possible, the manifests list the project homepage and license. Each software project's license governs its use and distribution.
+
+If you are a software author or rights holder and would like a manifest removed from this bucket, please contact me through [GitHub Issues](https://github.com/Nliuco/pianone-bucket/issues) and include the software name. I will remove the manifest as soon as possible after verifying the request.
+
 ## Contributing
 
 Before proposing an app, check whether it is already available in Scoop's `main`, `extras`, or a well-maintained community bucket. Please include its official project and download sources, and explain why it is useful to maintain here.

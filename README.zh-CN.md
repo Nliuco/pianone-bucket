@@ -29,6 +29,12 @@ scoop install pianone-bucket/<app-name>
 
 将 `<app-name>` 替换为 manifest 名称。
 
+## 收录说明与下架请求
+
+pianone-bucket 是一个独立维护的非商业个人 Scoop bucket。本仓库维护第三方软件的安装清单，Scoop 按清单中的链接从上游发布渠道下载软件。清单尽量标注项目主页和许可证，软件的使用和分发遵循各自的许可证。
+
+如果您是软件作者或相关权利人，希望本仓库移除某个软件的安装清单，请通过 [GitHub Issues](https://github.com/Nliuco/pianone-bucket/issues) 联系我，并注明软件名称。我会在核实请求后尽快移除对应清单。
+
 ## 贡献
 
 提交软件候选前，请先确认它尚未收录在 Scoop 的 `main`、`extras` 或维护良好的社区 bucket 中。请附上项目官网和官方下载来源，并说明为什么值得在此 bucket 维护。
