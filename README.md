@@ -12,6 +12,7 @@ This bucket aims to stay small and maintainable. Search results are leads for po
 | --- | --- |
 | [Hex Helper](https://github.com/steampunkboy666/hex-helper) (`hex-helper`) | Build and augment advice for League of Legends ARAM Mayhem. |
 | [NatPierce](https://www.natpierce.cn/) (`natpierce`) | Network tunneling and virtual networking. |
+| [PP Piano Keyboard](https://github.com/Peiratooo/Peirato-s-Piano-Keyboard) (`pp-piano-keyboard`) | Piano playing with computer or MIDI keyboards, visualization, and MIDI playback and practice. |
 | [Wu10Man](https://github.com/WereDev/Wu10Man) (`wu10man`) | Manage Windows updates, services, and preinstalled apps (upstream discontinued). |
 
 ## Usage
