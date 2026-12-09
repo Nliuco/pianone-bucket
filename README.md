@@ -14,6 +14,7 @@ This bucket aims to stay small and maintainable. Search results are leads for po
 | [NatPierce](https://www.natpierce.cn/) (`natpierce`) | Network tunneling and virtual networking. |
 | [PP Piano Keyboard](https://github.com/Peiratooo/Peirato-s-Piano-Keyboard) (`pp-piano-keyboard`) | Piano playing with computer or MIDI keyboards, visualization, and MIDI playback and practice. |
 | [Wu10Man](https://github.com/WereDev/Wu10Man) (`wu10man`) | Manage Windows updates, services, and preinstalled apps (upstream discontinued). |
+| [Zed ZH_CN](https://github.com/ReachForStar/zed-ZH_CN) (`zed-zh-cn`) | Zed code editor with Simplified Chinese localization. |
 
 ## Usage
 
