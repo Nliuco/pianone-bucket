@@ -13,6 +13,7 @@
 | [Hex Helper](https://github.com/steampunkboy666/hex-helper) (`hex-helper`) | 提供英雄联盟海克斯大乱斗的出装和强化建议。 |
 | [皎月连](https://www.natpierce.cn/) (`natpierce`) | 内网穿透与虚拟组网工具。 |
 | [PP 钢琴键盘](https://github.com/Peiratooo/Peirato-s-Piano-Keyboard) (`pp-piano-keyboard`) | 支持电脑或 MIDI 键盘演奏、琴键可视化，以及 MIDI 播放与跟练。 |
+| [ToDesk](https://www.todesk.com/) (`todesk`) | 远程控制和支持计算机，并传输文件。 |
 | [Wu10Man](https://github.com/WereDev/Wu10Man) (`wu10man`) | 管理 Windows 更新、服务和预装应用（上游已停更）。 |
 | [Zed 简体中文版](https://github.com/ReachForStar/zed-ZH_CN) (`zed-zh-cn`) | 提供简体中文界面的 Zed 代码编辑器。 |
 
