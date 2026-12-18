@@ -12,6 +12,7 @@ This bucket aims to stay small and maintainable. Apps are considered based on th
 | --- | --- |
 | [Foundation Sunshine](https://github.com/AlkaidLab/foundation-sunshine) (`foundation-sunshine`) | Low-latency game and desktop streaming to Moonlight clients, with virtual display support. |
 | [Hex Helper](https://github.com/steampunkboy666/hex-helper) (`hex-helper`) | Build and augment advice for League of Legends ARAM Mayhem. |
+| [Moonlight V+ for PC](https://github.com/qiin2333/moonlight-qt) (`moonlight-vplus`) | Enhanced Moonlight desktop client with Foundation Sunshine extensions. |
 | [NatPierce](https://www.natpierce.cn/) (`natpierce`) | Network tunneling and virtual networking. |
 | [PP Piano Keyboard](https://github.com/Peiratooo/Peirato-s-Piano-Keyboard) (`pp-piano-keyboard`) | Piano playing with computer or MIDI keyboards, visualization, and MIDI playback and practice. |
 | [ToDesk](https://www.todesk.com/) (`todesk`) | Remote control and support for computers, with file transfer. |
