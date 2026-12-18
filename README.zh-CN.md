@@ -10,6 +10,7 @@
 
 | 软件（manifest 名称） | 用途 |
 | --- | --- |
+| [Sunshine 基地版](https://github.com/AlkaidLab/foundation-sunshine) (`foundation-sunshine`) | 为 Moonlight 提供低延迟游戏和桌面串流，支持虚拟显示器。 |
 | [Hex Helper](https://github.com/steampunkboy666/hex-helper) (`hex-helper`) | 提供英雄联盟海克斯大乱斗的出装和强化建议。 |
 | [皎月连](https://www.natpierce.cn/) (`natpierce`) | 内网穿透与虚拟组网工具。 |
 | [PP 钢琴键盘](https://github.com/Peiratooo/Peirato-s-Piano-Keyboard) (`pp-piano-keyboard`) | 支持电脑或 MIDI 键盘演奏、琴键可视化，以及 MIDI 播放与跟练。 |

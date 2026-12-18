@@ -1,0 +1,59 @@
+{
+    "version": "2026.1202.61647",
+    "description": "Sunshine 基地版，为 Moonlight 提供低延迟游戏和桌面串流，支持虚拟显示器。",
+    "homepage": "https://github.com/AlkaidLab/foundation-sunshine",
+    "license": "GPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/AlkaidLab/foundation-sunshine/releases/download/v2026.1202.61647.%E6%9D%82%E9%B1%BC/Sunshine.v2026.1202.WindowsInstaller.exe",
+            "hash": "fbbe7c2d6db755c95cc839fcf6b4c5ef2da2120c4a75a0c64327cd3458b0aef9"
+        }
+    },
+    "installer": {
+        "script": [
+            "$process = Start-Process -FilePath \"$dir\\$fname\" -ArgumentList '/VERYSILENT', '/NORESTART' -Verb RunAs -WindowStyle Hidden -PassThru -Wait -ErrorAction Stop",
+            "if ($process.ExitCode -notin @(0, 3010)) { throw \"Foundation Sunshine installer exited with code $($process.ExitCode).\" }",
+            "$key = 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{B16E5C0D-7B8A-4E3B-9F1A-2D4C6E8F0A1B}_is1'",
+            "$installed = Get-ItemProperty -LiteralPath $key -ErrorAction Stop",
+            "if (($installed.DisplayVersion -ne $version) -and !$installed.DisplayVersion.StartsWith(\"$version.\")) { throw 'The installed Foundation Sunshine version does not match this manifest.' }",
+            "if (!(Test-Path -LiteralPath (Join-Path $installed.InstallLocation 'sunshine.exe'))) { throw 'The installed Foundation Sunshine executable was not found.' }",
+            "if ($process.ExitCode -eq 3010) { Write-Warning 'Foundation Sunshine 安装完成，需要重启 Windows。未自动重启。' }"
+        ]
+    },
+    "uninstaller": {
+        "script": [
+            "if ($cmd -ne 'uninstall') { return }",
+            "$key = 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\{B16E5C0D-7B8A-4E3B-9F1A-2D4C6E8F0A1B}_is1'",
+            "$installed = Get-ItemProperty -LiteralPath $key -ErrorAction SilentlyContinue",
+            "if (!$installed) { return }",
+            "$uninstaller = Join-Path $installed.InstallLocation 'unins000.exe'",
+            "if (!(Test-Path -LiteralPath $uninstaller)) { throw 'The Foundation Sunshine uninstaller is missing.' }",
+            "$process = Start-Process -FilePath $uninstaller -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART' -Verb RunAs -WindowStyle Hidden -PassThru -Wait -ErrorAction Stop",
+            "if ($process.ExitCode -notin @(0, 3010)) { throw \"Foundation Sunshine uninstaller exited with code $($process.ExitCode).\" }",
+            "if ($process.ExitCode -eq 3010) { Write-Warning 'Foundation Sunshine 卸载完成，需要重启 Windows。未自动重启。' }"
+        ]
+    },
+    "checkver": {
+        "url": "https://api.github.com/repos/AlkaidLab/foundation-sunshine/releases/latest",
+        "jsonpath": "$.assets[?(@.name =~ /WindowsInstaller[.]exe$/)].browser_download_url",
+        "regex": "download/(?<tag>v([\\d.]+)\\.[^/]+)/(?<file>[^/]+)",
+        "replace": "${1}"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/AlkaidLab/foundation-sunshine/releases/download/$matchTag/$matchFile",
+                "hash": {
+                    "url": "https://github.com/AlkaidLab/foundation-sunshine/releases/download/$matchTag/SHA256SUMS.txt"
+                }
+            }
+        }
+    },
+    "notes": [
+        "此 manifest 调用上游官方 EXE 安装器，安装、更新和卸载需要确认 Windows 管理员权限。",
+        "首次安装默认会安装虚拟显示器和虚拟手柄（ViGEmBus）驱动、注册系统服务、配置防火墙和开机启动，并修改 PATH。",
+        "程序和配置由官方安装器保存在 Program Files 下，Scoop 管理安装、更新和卸载。配置不位于 Scoop persist 目录。",
+        "卸载使用上游静默卸载器，默认保留配置、配对资料及 ViGEmBus 驱动。更新直接运行新安装器，不先卸载旧版。",
+        "请通过 scoop update foundation-sunshine 更新，避免应用内更新绕过 Scoop 管理。"
+    ]
+}
