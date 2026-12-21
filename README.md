@@ -2,7 +2,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-A curated Scoop bucket for useful apps not yet available in the main or popular community buckets.
+A curated Scoop bucket for useful apps not yet available in established official or community buckets, such as `main` and `extras`.
 
 This bucket aims to stay small and maintainable. Apps are considered based on their usefulness, trustworthy sources, reliable downloads and checksums, Scoop-compatible install and uninstall behavior, and ongoing maintenance cost.
 
@@ -43,6 +43,6 @@ If you are a software author or rights holder and would like a manifest removed 
 
 ## Contributing
 
-Before proposing an app, check whether it is already available in Scoop's `main`, `extras`, or a well-maintained community bucket. Please include its official project and download sources, and explain why it is useful to maintain here.
+Before proposing an app, check whether it is already available in established official or community Scoop buckets, such as `main` and `extras`. Please include its official project and download sources, and explain why it is useful to maintain here.
 
 New manifests should follow the [Scoop app manifest guidelines](https://github.com/ScoopInstaller/Scoop/wiki/App-Manifests) and the [Scoop contribution guide](https://github.com/ScoopInstaller/.github/blob/main/.github/CONTRIBUTING.md).
