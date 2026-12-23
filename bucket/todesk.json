@@ -1,5 +1,5 @@
 {
-    "version": "5.5.0.0",
+    "version": "5.5.3.0",
     "description": "用于远程控制计算机、提供远程支持和传输文件。",
     "homepage": "https://www.todesk.com/",
     "license": {
@@ -9,11 +9,11 @@
     "architecture": {
         "32bit": {
             "url": "https://dl.todesk.com/windows/ToDesk_Setup.exe#/dl.7z",
-            "hash": "6e513c0f4f484296a52bc7927b05ec43124e92a357829cf7616c4afebf2002d9"
+            "hash": "a7d868210e6568619c508f87419ceef360be2891c659d73a0bbe24c939424771"
         },
         "64bit": {
             "url": "https://dl.todesk.com/windows/ToDesk_Setup.exe#/dl.7z",
-            "hash": "6e513c0f4f484296a52bc7927b05ec43124e92a357829cf7616c4afebf2002d9"
+            "hash": "a7d868210e6568619c508f87419ceef360be2891c659d73a0bbe24c939424771"
         }
     },
     "pre_install": [
