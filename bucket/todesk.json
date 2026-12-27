@@ -8,11 +8,11 @@
     },
     "architecture": {
         "32bit": {
-            "url": "https://dl.todesk.com/windows/ToDesk_Setup.exe#/dl.7z",
+            "url": "https://dl.todesk.com/irrigation/ToDesk_5.5.3.0.exe#/dl.7z",
             "hash": "e5980c9721b4da3161537f2af96d574567f08e3900ab00ddacc852e09e656610"
         },
         "64bit": {
-            "url": "https://dl.todesk.com/windows/ToDesk_Setup.exe#/dl.7z",
+            "url": "https://dl.todesk.com/irrigation/ToDesk_5.5.3.0.exe#/dl.7z",
             "hash": "e5980c9721b4da3161537f2af96d574567f08e3900ab00ddacc852e09e656610"
         }
     },
@@ -45,10 +45,10 @@
     "autoupdate": {
         "architecture": {
             "32bit": {
-                "url": "https://dl.todesk.com/windows/ToDesk_Setup.exe#/dl.7z"
+                "url": "https://dl.todesk.com/irrigation/ToDesk_$version.exe#/dl.7z"
             },
             "64bit": {
-                "url": "https://dl.todesk.com/windows/ToDesk_Setup.exe#/dl.7z"
+                "url": "https://dl.todesk.com/irrigation/ToDesk_$version.exe#/dl.7z"
             }
         }
     },
