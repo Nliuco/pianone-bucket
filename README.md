@@ -10,6 +10,7 @@ This bucket aims to stay small and maintainable. Apps are considered based on th
 
 | App (manifest name) | Description |
 | --- | --- |
+| [Codex++](https://github.com/BigPizzaV3/CodexPlusPlus) (`codexplusplus`) | Enhance and manage AI coding agents with provider management, a local service, and extensions. |
 | [Hex Helper](https://github.com/steampunkboy666/hex-helper) (`hex-helper`) | Build and augment advice for League of Legends ARAM Mayhem. |
 | [Moonlight V+ for PC](https://github.com/qiin2333/moonlight-qt) (`moonlight-vplus`) | Enhanced Moonlight desktop client with Foundation Sunshine extensions. |
 | [NatPierce](https://www.natpierce.cn/) (`natpierce`) | Network tunneling and virtual networking. |

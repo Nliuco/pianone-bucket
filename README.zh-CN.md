@@ -10,6 +10,7 @@
 
 | 软件（manifest 名称） | 用途 |
 | --- | --- |
+| [Codex++](https://github.com/BigPizzaV3/CodexPlusPlus) (`codexplusplus`) | 增强和管理 AI 编程工具，支持供应商管理、本地服务和扩展。 |
 | [Hex Helper](https://github.com/steampunkboy666/hex-helper) (`hex-helper`) | 提供英雄联盟海克斯大乱斗的出装和强化建议。 |
 | [Moonlight V+ for PC](https://github.com/qiin2333/moonlight-qt) (`moonlight-vplus`) | 基于 Moonlight Qt 的增强型桌面客户端，支持 Foundation Sunshine 扩展。 |
 | [皎月连](https://www.natpierce.cn/) (`natpierce`) | 内网穿透与虚拟组网工具。 |
